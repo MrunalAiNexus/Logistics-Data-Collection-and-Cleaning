@@ -1,0 +1,47 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.pytest-logistics-*/
+.ipynb_checkpoints/
+data/raw/*
+data/interim/*
+data/cleaned/*
+data/rejected/*
+outputs/logs/*
+outputs/metrics/*
+outputs/charts/*
+outputs/reports/*
+docs/*.docx
+docs/data_dictionary.md
+.audit-runs/
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets.*
+
+# Temporary testing directories
+outputs/pytest-*/
+.pytest_cache/
+.pytest_tmp/
+pytest-tmp*/
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Local datasets
+data/raw/
+data/interim/
+data/cleaned/
+data/rejected/
+
+# Generated outputs
+outputs/logs/
